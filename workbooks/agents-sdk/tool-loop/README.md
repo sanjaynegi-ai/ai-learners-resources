@@ -29,7 +29,9 @@ A model proposes a tool call. Which application checks still have to happen?
 
 `tool-loop-v1` is a complete worked reference. All data are synthetic QuickCart stock. The actual Agent/Runner invokes a registered function tool, but the custom Model is scripted; it does not contact OpenAI. No multi-agent work or consequential tools are present.
 
-From repository root:
+If the Agents SDK is new to you, first work through the optional [beginner notebook](../beginner-course/OpenAI_Agents_SDK_Beginner.ipynb). It introduces agents, tools, sessions, handoffs, guardrails and evaluation. Its optional live OpenRouter route demonstrates an OpenAI-compatible third-party provider; live output is separate from this lab's deterministic offline evidence.
+
+From repository root, then synchronize this lab's own isolated project:
 
 **Execution requirements:** Python 3.11.13, Windows PowerShell, openai-agents 0.23.1; transitive lockfile. No model credentials, inference or paid calls. Keep the following working directory and supported environment; review paid/safety conditions before any live step.
 

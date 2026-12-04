@@ -58,6 +58,8 @@ Set up **one project at a time**, from the folder and lockfile that lesson names
 
 ## Study workflow and available material
 
+For an end-to-end architecture refresher, see the optional [GenAI system design handout](study-guides/genai-system-design/README.md). It walks through designing a conversational assistant across four workshop sessions.
+
 Every lesson follows the same rhythm:
 
 1. **Predict:** read the problem and decide what you expect before looking at the answer.
